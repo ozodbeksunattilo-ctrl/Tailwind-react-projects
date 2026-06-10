@@ -6,7 +6,7 @@ function Header() {
 <header>
 <div className='max-w-[1200px] mx-auto'>
 <nav className='py-6 px-6  flex items-center gap-7 justify-between'>
-    <img src="./public/Group 1.png" alt=""></img>
+    <img src="./src/assets/Group 1.png" alt=""></img>
 
 <div>
   <ol className='flex items-center gap-5 text-white'>

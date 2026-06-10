@@ -7,13 +7,13 @@ function Button() {
         <div className="max-w-[1200px] mx-auto">
           <section>
             <div className="text-center mt-[60px] flex items-center justify-center">
-              <img src="./public/heading.png" alt=""></img>
+              <img src="./src/assets/heading.png" alt=""></img>
             </div>
           </section>
           <section className="mt-[110px]  ">
             <div className="flex items-center justify-between gap-6 ">
               <div>
-                <img src="./public/image (27).png" alt=""></img>
+                <img src="./src/assets/image (27).png" alt=""></img>
               </div>
               <div>
                 <h1 className="text-white text-2xl py-[20px]">
@@ -42,7 +42,7 @@ function Button() {
           <section className="   mt-[110px] ">
             <div className="flex items-center justify-between gap-6  ">
               <div>
-                <img src="./public/image (27).png" alt=""></img>
+                <img src="./src/assets/image (27).png" alt=""></img>
               </div>
               <div>
                 <button className="py-[10px] px-[20px] text-white bg-[#018ABE] rounded-[5px] mt-[10px]">
@@ -96,12 +96,12 @@ function Button() {
                   tortor at tempor.
                 </p>
               </div>
-              <img src="./public/unsplash_M3fhZSBFoFQ.png" alt=""></img>
+              <img src="./src/assets/unsplash_M3fhZSBFoFQ.png" alt=""></img>
             </div>
           </section>
           <section>
             <div className="flex items-center gap-[104px] mt-[100px] justify-between">
-              <img src="./public/Rectangle 24.png" alt=""></img>
+              <img src="./src/assets/Rectangle 24.png" alt=""></img>
               <div>
                 <h2 className="text-white text-2xl py-[30px]">
                   RitmStyle гидротерапия
